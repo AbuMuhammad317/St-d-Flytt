@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt — Begär gratis offert | Städ &amp; Flytt</title>
+  <meta name="description" content="Kontakta Städ & Flytt för en gratis offert på flytthjälp, flyttstädning eller hemstädning. Svar inom 24 timmar — ring, mejla eller använd formuläret.">
+  <link rel="canonical" href="https://www.stadflytt.se/kontakt.html">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Städ &amp; Flytt">
+  <meta property="og:title" content="Kontakt | Städ &amp; Flytt">
+  <meta property="og:description" content="Begär gratis offert — svar inom 24 timmar.">
+  <meta property="og:url" content="https://www.stadflytt.se/kontakt.html">
+  <meta property="og:locale" content="sv_SE">
+  <meta name="twitter:card" content="summary">
+
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'self'; form-action 'self' mailto:">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0f6e5f">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Kontakta Städ & Flytt",
+    "url": "https://www.stadflytt.se/kontakt.html"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Hoppa till innehåll</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#0f6e5f"/>
+          <path d="M14 40h22l6-12H20z" fill="#ffffff"/>
+          <circle cx="24" cy="44" r="4.5" fill="#ffffff"/>
+          <circle cx="47" cy="44" r="4.5" fill="#ffffff"/>
+          <path d="M16 22l4-8 4 8" stroke="#f4a825" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        Städ &amp; Flytt
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Öppna menyn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="/">Hem</a></li>
+          <li><a href="/tjanster.html">Tjänster</a></li>
+          <li><a href="/om-oss.html">Om oss</a></li>
+          <li><a href="/kontakt.html" class="nav-cta" aria-current="page">Begär offert</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Kontakta oss</h1>
+          <p class="lead">Berätta vad du behöver hjälp med så återkommer vi med ett fast pris inom 24 timmar — kostnadsfritt och utan förpliktelser.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <h2>Begär offert</h2>
+            <!-- Ange en riktig endpoint (t.ex. Formspree) i action-attributet.
+                 Utan endpoint faller skriptet tillbaka på e-post. -->
+            <form class="form" id="contact-form" method="post" action="#" novalidate>
+              <p class="hp-field" aria-hidden="true">
+                <label for="company">Lämna fältet tomt</label>
+                <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+              </p>
+              <div>
+                <label for="name">Namn *</label>
+                <input type="text" id="name" name="name" autocomplete="name" required maxlength="100">
+              </div>
+              <div>
+                <label for="email">E-post *</label>
+                <input type="email" id="email" name="email" autocomplete="email" required maxlength="200">
+              </div>
+              <div>
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30">
+              </div>
+              <div>
+                <label for="service">Tjänst *</label>
+                <select id="service" name="service" required>
+                  <option value="">Välj tjänst…</option>
+                  <option value="flytthjalp">Flytthjälp</option>
+                  <option value="flyttstadning">Flyttstädning</option>
+                  <option value="hemstadning">Hemstädning</option>
+                  <option value="annat">Annat</option>
+                </select>
+              </div>
+              <div>
+                <label for="message">Meddelande *</label>
+                <textarea id="message" name="message" rows="5" required maxlength="2000" placeholder="Beskriv kort vad du behöver hjälp med, bostadens storlek och önskat datum."></textarea>
+              </div>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+              <button type="submit" class="btn">Skicka förfrågan</button>
+              <p class="text-muted fine-print">Vi använder dina uppgifter endast för att besvara din förfrågan och delar dem aldrig med tredje part.</p>
+            </form>
+          </div>
+          <div>
+            <h2>Direktkontakt</h2>
+            <ul class="contact-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 2 6a2 2 0 0 1 2-2z"/></svg>
+                <span><strong>Telefon</strong><br><a href="tel:+46700000000">070-000 00 00</a><br><span class="text-muted">Mån–lör 07–19</span></span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+                <span><strong>E-post</strong><br><a href="mailto:info@stadflytt.se">info@stadflytt.se</a><br><span class="text-muted">Svar inom 24 timmar</span></span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span><strong>Verksamhetsområde</strong><br><span class="text-muted">Vi utgår från Stockholm och tar uppdrag i hela regionen.</span></span>
+              </li>
+            </ul>
+            <h3>Bra att veta</h3>
+            <p class="text-muted">Offerten är alltid kostnadsfri och utan förpliktelser. RUT-avdrag dras direkt på fakturan för tjänster som omfattas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Städ &amp; Flytt</h3>
+          <p>Professionell flytthjälp och städservice med fast pris, försäkrat arbete och nöjd-kund-garanti.</p>
+        </div>
+        <div>
+          <h3>Tjänster</h3>
+          <ul>
+            <li><a href="/tjanster.html#flytthjalp">Flytthjälp</a></li>
+            <li><a href="/tjanster.html#flyttstadning">Flyttstädning</a></li>
+            <li><a href="/tjanster.html#hemstadning">Hemstädning</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kontakt</h3>
+          <ul>
+            <li><a href="tel:+46700000000">070-000 00 00</a></li>
+            <li><a href="mailto:info@stadflytt.se">info@stadflytt.se</a></li>
+            <li><a href="/kontakt.html">Kontaktformulär</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Städ &amp; Flytt. Alla rättigheter förbehållna.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
